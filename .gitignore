@@ -19,3 +19,6 @@ Thumbs.db
 
 # 임시 파일
 scratch_notion.json
+
+# 원시 데이터 및 개인정보 포함 Make 블루프린트 백업
+primary_data/*.json
